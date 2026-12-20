@@ -19,6 +19,7 @@ export function ActionLink({
 
   if (available) {
     const isExternal = href.startsWith('http://') || href.startsWith('https://');
+    const opensNewTab = isExternal || href.startsWith('/certificates/');
     const handleClick = (e) => {
       trackEvent('outbound_click', {
         label: ariaLabel || href,
@@ -29,8 +30,8 @@ export function ActionLink({
     return (
       <a
         href={href}
-        target={isExternal ? '_blank' : undefined}
-        rel={isExternal ? 'noopener noreferrer' : undefined}
+        target={opensNewTab ? '_blank' : undefined}
+        rel={opensNewTab ? 'noopener noreferrer' : undefined}
         aria-label={ariaLabel}
         title={title}
         onClick={handleClick}

@@ -149,7 +149,11 @@ All external URLs are managed centrally in [`frontend/src/data/links.js`](fronte
 | **PW Skills – Decode Java + DSA** | `https://pwskills.com/learn/certificate/7325d4d7-7716-406b-b600-8c29b376c413` |
 | **HackerRank – Frontend Developer** | `https://hackerrank.com/certificates/iframe/fb75ea383df4` |
 | **GfG – 160 Days Problem Solving** | `https://geeksforgeeks.org/certificate/89c5a884e4e64487903150430b0dce83` *(linked on DSA Achievement card)* |
-| **Pending `"REPLACE_ME"` Slots** | `resume.cv`, `certifications.oci2025`, `certifications.zohoGfg`, `washwear.github`, `margdarshak.liveDemo`, `visitor-pass` links, `publications.wearableIot`, `achievements.buildathon`, `achievements.hackshift` |
+| **Download CV** | Google Docs Resume (`links.js` -> `resume.cv`) |
+| **Oracle Cloud Infrastructure 2025** | `/certificates/oci-2025.jpg` *(hosted in `public/certificates/`)* |
+| **Tudedude Buildathon (Top 10 Finalist)** | `/certificates/tudedude-buildathon.jpg` |
+| **HackShift (Cmd+Shift+Create 2026) – IIIT Delhi** | `/certificates/hackshift-iiit-delhi.pdf` |
+| **Pending `"REPLACE_ME"` Slots** | `certifications.zohoGfg`, `washwear.github`, `margdarshak.liveDemo`, `visitor-pass` links, `publications.wearableIot` |
 
 ---
 

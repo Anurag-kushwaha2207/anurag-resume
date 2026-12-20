@@ -14,7 +14,7 @@ export const LINKS = {
     phone: 'tel:+919837101838',
   },
   resume: {
-    cv: 'https://drive.google.com/file/d/1t3uI-Jf8BddHdNYeT9HUF5WCUvALpfrH/view?usp=sharing',
+    cv: 'https://docs.google.com/document/d/1tatuISyPauUdIJM6e038Kub0Ue_ayQkspWmyBime2uY/edit?usp=sharing',
   },
   projects: {
     washwear: {
@@ -40,11 +40,11 @@ export const LINKS = {
     wearableIot: 'REPLACE_ME',
   },
   achievements: {
-    buildathon: 'REPLACE_ME',
-    hackshift: 'REPLACE_ME',
+    buildathon: '/certificates/tudedude-buildathon.jpg',
+    hackshift: '/certificates/hackshift-iiit-delhi.pdf',
   },
   certifications: {
-    oci2025: 'REPLACE_ME',
+    oci2025: '/certificates/oci-2025.jpg',
     ibmMl: 'https://coursera.org/verify/AJOHOAL3G9VP',
     googleAi: 'https://coursera.org/verify/CHN5SYRA25JM',
     pwJavaDsa: 'https://pwskills.com/learn/certificate/7325d4d7-7716-406b-b600-8c29b376c413',
