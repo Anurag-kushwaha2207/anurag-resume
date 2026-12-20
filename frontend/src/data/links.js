@@ -14,7 +14,7 @@ export const LINKS = {
     phone: 'tel:+919837101838',
   },
   resume: {
-    cv: 'REPLACE_ME',
+    cv: 'https://drive.google.com/file/d/1t3uI-Jf8BddHdNYeT9HUF5WCUvALpfrH/view?usp=sharing',
   },
   projects: {
     washwear: {
