@@ -89,8 +89,8 @@ anurag-resume/
 │           └── SmartImage.jsx         # Renders @images assets or clean "Add your photo here" placeholders
 └── images/
     ├── profile/
-    │   ├── profile.jpg        # Hero portrait (870x1080, 56.7 KB)
-    │   └── about.jpeg         # About portrait (895x1120, 89.0 KB)
+    │   ├── profile.jpg        # Hero portrait (576x680, 63.3 KB)
+    │   └── about.jpg          # About portrait (728x468, 41.5 KB)
     ├── projects/
     │   ├── washwear.webp      # 1023x1280, 100.4 KB
     │   ├── margdarshak.webp   # 1280x720, 67.3 KB
@@ -171,8 +171,8 @@ Heavy project screenshots (~`20.2 MB` combined as raw PNGs) were resized and com
 
 | Asset | Folder | Dimensions | Built Size |
 | --- | --- | --- | --- |
-| `profile.jpg` | `images/profile/` | `870 × 1080` | `56.7 KB` |
-| `about.jpeg` | `images/profile/` | `895 × 1120` | `89.0 KB` |
+| `profile.jpg` | `images/profile/` | `576 × 680` | `63.3 KB` |
+| `about.jpg` | `images/profile/` | `728 × 468` | `41.5 KB` |
 | `margdarshak.webp` | `images/projects/` | `1280 × 720` | `67.3 KB` |
 | `visitor-pass.webp` | `images/projects/` | `1280 × 720` | `93.0 KB` |
 | `washwear.webp` | `images/projects/` | `1023 × 1280` | `100.4 KB` |

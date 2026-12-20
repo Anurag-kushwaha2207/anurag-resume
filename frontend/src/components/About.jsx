@@ -34,7 +34,7 @@ export function About() {
                 imageKey="profile/about.jpg"
                 alt="Anurag Singh engineering workspace"
                 recommendedSize="800 × 960 px"
-                imgClassName="h-full w-full object-cover object-top"
+                imgClassName="h-full w-full object-cover object-[42%_center]"
               />
             </div>
 
