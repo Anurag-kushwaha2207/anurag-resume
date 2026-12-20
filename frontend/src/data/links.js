@@ -7,7 +7,7 @@
 export const LINKS = {
   social: {
     github: 'https://github.com/Anurag-kushwaha2207',
-    linkedin: 'https://linkedin.com/in/anurag-singh-393521245',
+    linkedin: 'https://www.linkedin.com/in/anurag-singh-393521245/',
     leetcode: 'https://leetcode.com/u/AnuragKushwaha2207',
     instagram: 'https://www.instagram.com/Anuragkushwaha2207',
     twitter: 'https://x.com/anuragkush2207',

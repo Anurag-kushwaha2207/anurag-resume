@@ -64,8 +64,8 @@ export function Navbar({ isDark, toggleTheme }) {
         className="mx-auto flex max-w-7xl items-center justify-between px-4 py-3.5 sm:px-6 lg:px-8"
       >
         {/* Logo + Name/Title */}
-        <a href="#home" className="group flex items-center gap-3 focus:outline-none">
-          <div className="relative flex h-10 w-10 items-center justify-center rounded-xl bg-[#0B0F1A] font-display text-base font-bold tracking-tight text-white shadow-md transition-transform duration-300 group-hover:scale-105 dark:bg-white dark:text-[#0B0F1A]">
+        <a href="#home" className="group flex items-center gap-2.5 focus:outline-none sm:gap-3">
+          <div className="relative flex h-9 w-9 shrink-0 items-center justify-center rounded-xl bg-[#0B0F1A] font-display text-sm font-bold tracking-tight text-white shadow-md transition-transform duration-300 group-hover:scale-105 dark:bg-white dark:text-[#0B0F1A] sm:h-10 sm:w-10 sm:text-base">
             <span>A</span>
             <span className="text-[#E11D2E]">S</span>
             <span className="absolute -right-1 -top-1 h-2.5 w-2.5 rounded-full bg-[#E11D2E] ring-2 ring-white dark:ring-[#0B0F1A]" />
@@ -74,7 +74,7 @@ export function Navbar({ isDark, toggleTheme }) {
             <span className="block font-display text-sm font-bold text-[#0B0F1A] dark:text-white sm:text-base">
               {PROFILE.fullName}
             </span>
-            <span className="block text-xs font-medium text-slate-500 dark:text-slate-400">
+            <span className="block text-[11px] font-medium text-slate-500 dark:text-slate-400 sm:text-xs">
               Full Stack Developer
             </span>
           </div>
@@ -108,7 +108,7 @@ export function Navbar({ isDark, toggleTheme }) {
         </ul>
 
         {/* Right Actions */}
-        <div className="flex items-center gap-3">
+        <div className="flex items-center gap-2 sm:gap-3">
           <ThemePullRope isDark={isDark} toggleTheme={toggleTheme} />
 
           <div className="hidden sm:block">

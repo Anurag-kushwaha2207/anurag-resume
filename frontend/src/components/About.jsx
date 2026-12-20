@@ -24,7 +24,7 @@ export function About() {
           transition={{ duration: 0.6 }}
           className="relative flex justify-center lg:col-span-5"
         >
-          <div className="relative h-80 w-80 sm:h-96 sm:w-96">
+          <div className="relative h-64 w-64 sm:h-80 sm:w-80 lg:h-96 lg:w-96">
             <div
               aria-hidden="true"
               className="animate-blob-morph absolute -inset-3 bg-gradient-to-tr from-[#0B0F1A] via-[#1F2937] to-[#E11D2E] opacity-90 dark:from-[#E11D2E] dark:to-[#13192B]"
@@ -39,7 +39,7 @@ export function About() {
             </div>
 
             {/* Floating Experience Badge */}
-            <div className="animate-float-slow absolute -bottom-3 -right-2 rounded-2xl border border-slate-200 bg-white px-4 py-3 shadow-card dark:border-white/15 dark:bg-[#13192B]">
+            <div className="animate-float-slow absolute -bottom-3 right-0 rounded-2xl border border-slate-200 bg-white px-3.5 py-2.5 shadow-card dark:border-white/15 dark:bg-[#13192B] sm:-right-2 sm:px-4 sm:py-3">
               <div className="flex items-center gap-3">
                 <div className="flex h-10 w-10 items-center justify-center rounded-xl bg-[#E11D2E] text-white">
                   <ShieldCheck className="h-5 w-5" aria-hidden="true" />

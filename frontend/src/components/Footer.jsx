@@ -31,7 +31,7 @@ export function Footer() {
   ];
 
   return (
-    <footer className="border-t border-white/10 bg-[#0B0F1A] py-12 text-slate-300">
+    <footer className="overflow-hidden border-t border-white/10 bg-[#0B0F1A] py-12 text-slate-300">
       <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
         <div className="flex flex-col items-start justify-between gap-8 md:flex-row md:items-center">
           {/* Brand */}

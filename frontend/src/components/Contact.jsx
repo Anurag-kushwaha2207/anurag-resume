@@ -75,7 +75,7 @@ export function Contact() {
   return (
     <section
       id="contact"
-      className="bg-[#FAFAFA] py-20 dark:bg-[#0B0F1A] sm:py-24"
+      className="overflow-hidden bg-[#FAFAFA] py-20 dark:bg-[#0B0F1A] sm:py-24"
     >
       <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
         <div className="mx-auto max-w-2xl text-center">
@@ -97,7 +97,7 @@ export function Contact() {
             whileInView={{ opacity: 1, x: 0 }}
             viewport={{ once: true, amount: 0.05 }}
             transition={{ duration: 0.55 }}
-            className="flex flex-col justify-between rounded-3xl bg-[#0B0F1A] p-7 text-white shadow-card-dark lg:col-span-5 sm:p-8"
+            className="flex flex-col justify-between rounded-3xl bg-[#0B0F1A] p-5 text-white shadow-card-dark lg:col-span-5 sm:p-8"
           >
             <div>
               <span className="inline-block rounded-full bg-[#E11D2E]/20 px-3 py-1 text-xs font-bold text-[#FF5E6C]">
@@ -110,21 +110,21 @@ export function Contact() {
 
               <div className="mt-8 space-y-4">
                 {/* Email */}
-                <div className="flex items-center justify-between gap-3 rounded-2xl border border-white/10 bg-white/5 p-4">
-                  <div className="flex items-center gap-3 overflow-hidden">
+                <div className="flex items-center justify-between gap-3 rounded-2xl border border-white/10 bg-white/5 p-3.5 sm:p-4">
+                  <a
+                    href={LINKS.social.email}
+                    className="group flex min-w-0 flex-1 items-center gap-3"
+                  >
                     <div className="flex h-10 w-10 shrink-0 items-center justify-center rounded-xl bg-[#E11D2E] text-white">
                       <Mail className="h-4 w-4" aria-hidden="true" />
                     </div>
                     <div className="min-w-0">
                       <p className="text-xs text-slate-400">Email</p>
-                      <a
-                        href={LINKS.social.email}
-                        className="block truncate text-sm font-semibold text-white hover:text-[#FF5E6C]"
-                      >
+                      <p className="truncate text-sm font-semibold text-white group-hover:text-[#FF5E6C]">
                         {PROFILE.email}
-                      </a>
+                      </p>
                     </div>
-                  </div>
+                  </a>
                   <button
                     type="button"
                     onClick={() => handleCopy('email', PROFILE.email)}
@@ -136,21 +136,21 @@ export function Contact() {
                 </div>
 
                 {/* Phone */}
-                <div className="flex items-center justify-between gap-3 rounded-2xl border border-white/10 bg-white/5 p-4">
-                  <div className="flex items-center gap-3">
+                <div className="flex items-center justify-between gap-3 rounded-2xl border border-white/10 bg-white/5 p-3.5 sm:p-4">
+                  <a
+                    href={LINKS.social.phone}
+                    className="group flex min-w-0 flex-1 items-center gap-3"
+                  >
                     <div className="flex h-10 w-10 shrink-0 items-center justify-center rounded-xl bg-[#E11D2E] text-white">
                       <Phone className="h-4 w-4" aria-hidden="true" />
                     </div>
-                    <div>
+                    <div className="min-w-0">
                       <p className="text-xs text-slate-400">Phone</p>
-                      <a
-                        href={LINKS.social.phone}
-                        className="text-sm font-semibold text-white hover:text-[#FF5E6C]"
-                      >
+                      <p className="text-sm font-semibold text-white group-hover:text-[#FF5E6C]">
                         +91 {PROFILE.phone}
-                      </a>
+                      </p>
                     </div>
-                  </div>
+                  </a>
                   <button
                     type="button"
                     onClick={() => handleCopy('phone', PROFILE.phone)}
@@ -162,22 +162,22 @@ export function Contact() {
                 </div>
 
                 {/* WhatsApp */}
-                <div className="flex items-center justify-between gap-3 rounded-2xl border border-white/10 bg-white/5 p-4">
-                  <div className="flex items-center gap-3">
+                <div className="flex items-center justify-between gap-3 rounded-2xl border border-white/10 bg-white/5 p-3.5 sm:p-4">
+                  <ActionLink
+                    href={LINKS.social.whatsapp}
+                    ariaLabel="Chat on WhatsApp"
+                    className="group flex min-w-0 flex-1 items-center gap-3"
+                  >
                     <div className="flex h-10 w-10 shrink-0 items-center justify-center rounded-xl bg-emerald-600 text-white">
                       <WhatsAppIcon className="h-4 w-4" />
                     </div>
-                    <div>
+                    <div className="min-w-0">
                       <p className="text-xs text-slate-400">WhatsApp</p>
-                      <ActionLink
-                        href={LINKS.social.whatsapp}
-                        ariaLabel="Chat on WhatsApp"
-                        className="text-sm font-semibold text-white hover:text-emerald-400"
-                      >
+                      <p className="truncate text-sm font-semibold text-white group-hover:text-emerald-400">
                         +91 {PROFILE.phone} (Chat Now)
-                      </ActionLink>
+                      </p>
                     </div>
-                  </div>
+                  </ActionLink>
                   <button
                     type="button"
                     onClick={() => handleCopy('whatsapp', PROFILE.phone)}
@@ -189,22 +189,22 @@ export function Contact() {
                 </div>
 
                 {/* LinkedIn */}
-                <div className="flex items-center justify-between gap-3 rounded-2xl border border-white/10 bg-white/5 p-4">
-                  <div className="flex items-center gap-3 overflow-hidden">
+                <div className="flex items-center justify-between gap-3 rounded-2xl border border-white/10 bg-white/5 p-3.5 sm:p-4">
+                  <ActionLink
+                    href={LINKS.social.linkedin}
+                    ariaLabel="Connect on LinkedIn"
+                    className="group flex min-w-0 flex-1 items-center gap-3"
+                  >
                     <div className="flex h-10 w-10 shrink-0 items-center justify-center rounded-xl bg-[#0A66C2] text-white">
                       <Linkedin className="h-4 w-4" aria-hidden="true" />
                     </div>
                     <div className="min-w-0">
                       <p className="text-xs text-slate-400">LinkedIn</p>
-                      <ActionLink
-                        href={LINKS.social.linkedin}
-                        ariaLabel="Connect on LinkedIn"
-                        className="block truncate text-sm font-semibold text-white hover:text-[#60A5FA]"
-                      >
+                      <p className="truncate text-sm font-semibold text-white group-hover:text-[#60A5FA]">
                         anurag-singh-393521245
-                      </ActionLink>
+                      </p>
                     </div>
-                  </div>
+                  </ActionLink>
                   <button
                     type="button"
                     onClick={() => handleCopy('linkedin', LINKS.social.linkedin)}
@@ -216,11 +216,11 @@ export function Contact() {
                 </div>
 
                 {/* Location */}
-                <div className="flex items-center gap-3 rounded-2xl border border-white/10 bg-white/5 p-4">
+                <div className="flex items-center gap-3 rounded-2xl border border-white/10 bg-white/5 p-3.5 sm:p-4">
                   <div className="flex h-10 w-10 shrink-0 items-center justify-center rounded-xl bg-[#E11D2E] text-white">
                     <MapPin className="h-4 w-4" aria-hidden="true" />
                   </div>
-                  <div>
+                  <div className="min-w-0">
                     <p className="text-xs text-slate-400">Location</p>
                     <p className="text-sm font-semibold text-white">{PROFILE.location}</p>
                   </div>
@@ -253,7 +253,7 @@ export function Contact() {
             whileInView={{ opacity: 1, x: 0 }}
             viewport={{ once: true, amount: 0.05 }}
             transition={{ duration: 0.55 }}
-            className="rounded-3xl border border-slate-200 bg-white p-7 shadow-card dark:border-white/10 dark:bg-[#13192B] dark:shadow-card-dark lg:col-span-7 sm:p-8"
+            className="rounded-3xl border border-slate-200 bg-white p-5 shadow-card dark:border-white/10 dark:bg-[#13192B] dark:shadow-card-dark lg:col-span-7 sm:p-8"
           >
             <form onSubmit={handleSubmit} className="space-y-5">
               <div className="grid grid-cols-1 gap-5 sm:grid-cols-2">

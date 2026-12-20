@@ -18,7 +18,7 @@ export function Achievements() {
   return (
     <section
       id="achievements"
-      className="bg-white py-20 dark:bg-[#0E1320] sm:py-24"
+      className="overflow-hidden bg-white py-20 dark:bg-[#0E1320] sm:py-24"
     >
       <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
         <div className="mx-auto max-w-2xl text-center">

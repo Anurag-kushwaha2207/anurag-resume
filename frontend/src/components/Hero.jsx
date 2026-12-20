@@ -41,7 +41,7 @@ export function Hero() {
   return (
     <section
       id="home"
-      className="relative flex min-h-screen items-center overflow-hidden bg-[#FAFAFA] pb-16 pt-28 dark:bg-[#0B0F1A]"
+      className="relative flex min-h-screen flex-col justify-center overflow-hidden bg-[#FAFAFA] pb-12 pt-24 dark:bg-[#0B0F1A] sm:pb-20 sm:pt-28"
     >
       {/* Background Layer: optional /images/hero-bg.mp4 or animated gradient mesh */}
       {heroVideoSrc ? (
@@ -144,7 +144,7 @@ export function Hero() {
                 animate: { opacity: 1, scale: 1 },
                 transition: { duration: 0.7, delay: 0.15 },
               })}
-          className="relative flex min-h-[430px] items-center justify-center lg:col-span-6 lg:min-h-[540px]"
+          className="relative flex min-h-[340px] items-center justify-center sm:min-h-[430px] lg:col-span-6 lg:min-h-[540px]"
         >
           {/* Live React Three Fiber 3D Scene (deferred slightly for instant First Paint) */}
           {mount3D && (
@@ -155,7 +155,7 @@ export function Hero() {
 
           {/* Center Red Organic Blob with Photo */}
           <div className="relative z-20 flex flex-col items-center">
-            <div className="relative h-72 w-72 sm:h-80 sm:w-80">
+            <div className="relative h-60 w-60 sm:h-80 sm:w-80">
               {/* Outer animated red blob backdrop */}
               <div
                 aria-hidden="true"
@@ -180,11 +180,11 @@ export function Hero() {
               </div>
 
               {/* Floating Internship / Research Pill */}
-              <div className="animate-float-slow absolute -bottom-3 -left-4 z-30 rounded-2xl border border-slate-200/80 bg-white/95 px-4 py-2.5 shadow-card backdrop-blur-md dark:border-white/15 dark:bg-[#0B0F1A]/95">
+              <div className="animate-float-slow absolute -bottom-3 left-0 z-30 rounded-2xl border border-slate-200/80 bg-white/95 px-3.5 py-2 shadow-card backdrop-blur-md dark:border-white/15 dark:bg-[#0B0F1A]/95 sm:-left-4 sm:px-4 sm:py-2.5">
                 <p className="text-xs font-semibold uppercase tracking-wider text-slate-400">
                   Target Role
                 </p>
-                <p className="text-sm font-bold text-[#0B0F1A] dark:text-white">
+                <p className="text-xs font-bold text-[#0B0F1A] dark:text-white sm:text-sm">
                   Summer &apos;27 SWE Intern
                 </p>
               </div>
@@ -192,13 +192,13 @@ export function Hero() {
 
             {/* Handwritten-style Tagline */}
             <div className="relative mt-7 flex flex-col items-center">
-              <p className="font-script -rotate-2 text-2xl font-bold text-[#0B0F1A] dark:text-white sm:text-3xl">
+              <p className="font-script -rotate-2 text-center text-2xl font-bold text-[#0B0F1A] dark:text-white sm:text-3xl">
                 &ldquo;{PROFILE.tagline}&rdquo;
               </p>
               <svg
                 aria-hidden="true"
                 viewBox="0 0 220 14"
-                className="mt-0.5 h-3 w-48 text-[#E11D2E]"
+                className="mt-0.5 h-3 w-40 text-[#E11D2E] sm:w-48"
                 fill="none"
               >
                 <path
@@ -214,7 +214,7 @@ export function Hero() {
       </div>
 
       {/* Bottom Scroll Down Indicator */}
-      <div className="absolute bottom-6 left-1/2 z-20 -translate-x-1/2">
+      <div className="relative z-20 mt-8 flex justify-center lg:absolute lg:bottom-6 lg:left-1/2 lg:mt-0 lg:-translate-x-1/2">
         <a
           href="#skills"
           className="group flex flex-col items-center gap-1.5 text-xs font-semibold uppercase tracking-[0.2em] text-slate-500 transition hover:text-[#E11D2E] dark:text-slate-400"

@@ -142,7 +142,7 @@ export function ThemePullRope({ isDark, toggleTheme }) {
   };
 
   return (
-    <div className="group relative flex h-10 w-11 items-center justify-center">
+    <div className="group relative flex h-9 w-9 origin-top scale-90 items-center justify-center sm:h-10 sm:w-11 sm:scale-100">
       {/* Top Fixture Bracket inside Navbar */}
       <div
         aria-hidden="true"

@@ -77,7 +77,7 @@ function ProjectCard({ project, index, onSelect, reducedMotion }) {
           </div>
 
           {/* Body */}
-          <div className="flex flex-1 flex-col justify-between p-7">
+          <div className="flex flex-1 flex-col justify-between p-5 sm:p-7">
             <div>
               <span className="mb-2.5 inline-block rounded-full bg-[#0B0F1A]/90 px-3 py-1 text-xs font-bold uppercase tracking-wider text-white dark:bg-white/10">
                 {project.category}
@@ -176,7 +176,7 @@ export function Projects() {
   };
 
   return (
-    <section id="projects" className="bg-white py-20 dark:bg-[#0E1320] sm:py-24">
+    <section id="projects" className="overflow-hidden bg-white py-20 dark:bg-[#0E1320] sm:py-24">
       <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
         <div className="flex flex-col justify-between gap-4 sm:flex-row sm:items-end">
           <div>
