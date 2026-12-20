@@ -31,7 +31,7 @@ export const LINKS = {
     },
     'visitor-pass-management': {
       github: 'https://github.com/Anurag-kushwaha2207/Visitor_App',
-      liveDemo: 'REPLACE_ME',
+      liveDemo: 'https://visitor-app-2207.web.app',
     },
     'federated-learning-dp-xai': {
       github: 'https://github.com/Anurag-kushwaha2207/Explainable_Ai_With_Federeted_Learning-Diffrential_Privacy',
