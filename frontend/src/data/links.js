@@ -12,6 +12,7 @@ export const LINKS = {
     instagram: 'https://www.instagram.com/Anuragkushwaha2207',
     twitter: 'https://x.com/anuragkush2207',
     youtube: 'https://www.youtube.com/@AnuragTalkies',
+    scholar: 'https://scholar.google.com/citations?hl=en&user=-fbByAcAAAAJ',
     whatsapp: 'https://wa.me/919837101838',
     geeksforgeeks: 'REPLACE_ME',
     email: 'mailto:anuragkushwaha2207@outlook.com',

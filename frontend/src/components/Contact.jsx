@@ -8,7 +8,7 @@ import { trackEvent } from '../utils/analytics';
 import { submitContactMessage } from '../utils/contact';
 import { ActionLink } from './ActionLink';
 import { MagneticButton } from './MagneticButton';
-import { InstagramIcon, WhatsAppIcon, XTwitterIcon, YouTubeIcon } from './SocialIcons';
+import { InstagramIcon, ScholarIcon, WhatsAppIcon, XTwitterIcon, YouTubeIcon } from './SocialIcons';
 
 const INITIAL_FORM = {
   name: '',
@@ -64,6 +64,7 @@ export function Contact() {
     { label: 'GitHub', href: LINKS.social.github, icon: Github },
     { label: 'LinkedIn', href: LINKS.social.linkedin, icon: Linkedin },
     { label: 'LeetCode', href: LINKS.social.leetcode, icon: Code2 },
+    { label: 'Google Scholar', href: LINKS.social.scholar, icon: ScholarIcon },
     { label: 'Twitter (X)', href: LINKS.social.twitter, icon: XTwitterIcon },
     { label: 'Instagram', href: LINKS.social.instagram, icon: InstagramIcon },
     { label: 'YouTube', href: LINKS.social.youtube, icon: YouTubeIcon },
@@ -184,6 +185,33 @@ export function Contact() {
                     className="flex h-8 w-8 shrink-0 items-center justify-center rounded-lg bg-white/10 text-slate-200 transition hover:bg-emerald-600"
                   >
                     {copiedField === 'whatsapp' ? <Check className="h-4 w-4" /> : <Copy className="h-4 w-4" />}
+                  </button>
+                </div>
+
+                {/* LinkedIn */}
+                <div className="flex items-center justify-between gap-3 rounded-2xl border border-white/10 bg-white/5 p-4">
+                  <div className="flex items-center gap-3 overflow-hidden">
+                    <div className="flex h-10 w-10 shrink-0 items-center justify-center rounded-xl bg-[#0A66C2] text-white">
+                      <Linkedin className="h-4 w-4" aria-hidden="true" />
+                    </div>
+                    <div className="min-w-0">
+                      <p className="text-xs text-slate-400">LinkedIn</p>
+                      <ActionLink
+                        href={LINKS.social.linkedin}
+                        ariaLabel="Connect on LinkedIn"
+                        className="block truncate text-sm font-semibold text-white hover:text-[#60A5FA]"
+                      >
+                        anurag-singh-393521245
+                      </ActionLink>
+                    </div>
+                  </div>
+                  <button
+                    type="button"
+                    onClick={() => handleCopy('linkedin', LINKS.social.linkedin)}
+                    aria-label="Copy LinkedIn URL"
+                    className="flex h-8 w-8 shrink-0 items-center justify-center rounded-lg bg-white/10 text-slate-200 transition hover:bg-[#0A66C2]"
+                  >
+                    {copiedField === 'linkedin' ? <Check className="h-4 w-4" /> : <Copy className="h-4 w-4" />}
                   </button>
                 </div>
 

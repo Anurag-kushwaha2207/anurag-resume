@@ -1,5 +1,6 @@
 import { motion } from 'framer-motion';
-import { BookOpen, ExternalLink, Shield } from 'lucide-react';
+import { BookOpen, ExternalLink, GraduationCap, Shield } from 'lucide-react';
+import { LINKS } from '../data/links';
 import { PUBLICATIONS } from '../data/resume';
 import { useReducedMotion } from '../hooks/useReducedMotion';
 import { ActionLink } from './ActionLink';
@@ -13,16 +14,28 @@ export function Publications() {
       className="bg-[#FAFAFA] py-20 dark:bg-[#0B0F1A] sm:py-24"
     >
       <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
-        <div className="max-w-2xl">
-          <span className="inline-block rounded-full bg-[#E11D2E]/10 px-3.5 py-1 text-xs font-bold uppercase tracking-[0.2em] text-[#E11D2E]">
-            Academic Research
-          </span>
-          <h2 className="mt-3 font-display text-3xl font-bold tracking-tight text-[#0B0F1A] dark:text-white sm:text-4xl">
-            Research <span className="text-[#E11D2E]">Publications</span>
-          </h2>
-          <p className="mt-2 text-base text-slate-600 dark:text-slate-300">
-            Peer-reviewed work on Differential Privacy for healthcare data and wearable IoT telemetry.
-          </p>
+        <div className="flex flex-col justify-between gap-4 sm:flex-row sm:items-end">
+          <div className="max-w-2xl">
+            <span className="inline-block rounded-full bg-[#E11D2E]/10 px-3.5 py-1 text-xs font-bold uppercase tracking-[0.2em] text-[#E11D2E]">
+              Academic Research
+            </span>
+            <h2 className="mt-3 font-display text-3xl font-bold tracking-tight text-[#0B0F1A] dark:text-white sm:text-4xl">
+              Research <span className="text-[#E11D2E]">Publications</span>
+            </h2>
+            <p className="mt-2 text-base text-slate-600 dark:text-slate-300">
+              Peer-reviewed work on Differential Privacy for healthcare data and wearable IoT telemetry.
+            </p>
+          </div>
+
+          <ActionLink
+            href={LINKS.social.scholar}
+            ariaLabel="View Google Scholar profile"
+            className="inline-flex items-center gap-2 self-start rounded-xl border border-slate-200 bg-white px-4 py-2.5 text-sm font-semibold text-[#0B0F1A] shadow-sm transition hover:border-[#E11D2E] hover:bg-[#E11D2E] hover:text-white dark:border-white/15 dark:bg-[#13192B] dark:text-white dark:hover:border-[#E11D2E] dark:hover:bg-[#E11D2E]"
+          >
+            <GraduationCap className="h-4 w-4 text-[#E11D2E] group-hover:text-white" aria-hidden="true" />
+            <span>Google Scholar</span>
+            <ExternalLink className="h-3.5 w-3.5" aria-hidden="true" />
+          </ActionLink>
         </div>
 
         <div className="mt-10 grid grid-cols-1 gap-6 md:grid-cols-2">
