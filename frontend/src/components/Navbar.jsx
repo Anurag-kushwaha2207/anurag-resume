@@ -1,9 +1,10 @@
 import { AnimatePresence, motion } from 'framer-motion';
 import { Download, Menu, X } from 'lucide-react';
-import { useEffect, useState } from 'react';
+import { useEffect, useRef, useState } from 'react';
 import { LINKS } from '../data/links';
 import { PROFILE } from '../data/resume';
 import { useScrollProgress } from '../hooks/useScrollProgress';
+import { handleSectionLink } from '../utils/scroll';
 import { ActionLink } from './ActionLink';
 import { MagneticButton } from './MagneticButton';
 import { ThemePullRope } from './ThemePullRope';
@@ -22,6 +23,35 @@ export function Navbar({ isDark, toggleTheme }) {
   const { y, progress } = useScrollProgress();
   const [activeId, setActiveId] = useState('home');
   const [mobileOpen, setMobileOpen] = useState(false);
+  const headerRef = useRef(null);
+
+  useEffect(() => {
+    if (!mobileOpen) return undefined;
+
+    const handleOutsideOrEsc = (e) => {
+      if (e.type === 'keydown' && e.key === 'Escape') {
+        setMobileOpen(false);
+      } else if (e.type === 'pointerdown' && headerRef.current && !headerRef.current.contains(e.target)) {
+        setMobileOpen(false);
+      }
+    };
+
+    document.addEventListener('pointerdown', handleOutsideOrEsc);
+    window.addEventListener('keydown', handleOutsideOrEsc);
+    return () => {
+      document.removeEventListener('pointerdown', handleOutsideOrEsc);
+      window.removeEventListener('keydown', handleOutsideOrEsc);
+    };
+  }, [mobileOpen]);
+
+  const handleSectionLinkClick = (e, href) => {
+    const wasDrawerOpen = mobileOpen;
+    setMobileOpen(false);
+    if (!handleSectionLink(e, href, wasDrawerOpen ? { delay: 160 } : undefined)) {
+      return;
+    }
+    setActiveId(href.slice(1));
+  };
 
   useEffect(() => {
     const sections = NAV_ITEMS.map((item) => document.getElementById(item.href.slice(1))).filter(Boolean);
@@ -46,6 +76,7 @@ export function Navbar({ isDark, toggleTheme }) {
 
   return (
     <header
+      ref={headerRef}
       className={`fixed inset-x-0 top-0 z-50 transition-all duration-300 ${
         isScrolled
           ? 'border-b border-slate-200/80 bg-white/85 shadow-sm backdrop-blur-lg dark:border-white/10 dark:bg-[#0B0F1A]/85'
@@ -64,7 +95,11 @@ export function Navbar({ isDark, toggleTheme }) {
         className="mx-auto flex max-w-7xl items-center justify-between px-4 py-3.5 sm:px-6 lg:px-8"
       >
         {/* Logo + Name/Title */}
-        <a href="#home" className="group flex items-center gap-2.5 focus:outline-none sm:gap-3">
+        <a
+          href="#home"
+          onClick={(e) => handleSectionLinkClick(e, '#home')}
+          className="group flex items-center gap-2.5 focus:outline-none sm:gap-3"
+        >
           <div className="relative flex h-9 w-9 shrink-0 items-center justify-center rounded-xl bg-[#0B0F1A] font-display text-sm font-bold tracking-tight text-white shadow-md transition-transform duration-300 group-hover:scale-105 dark:bg-white dark:text-[#0B0F1A] sm:h-10 sm:w-10 sm:text-base">
             <span>A</span>
             <span className="text-[#E11D2E]">S</span>
@@ -88,6 +123,7 @@ export function Navbar({ isDark, toggleTheme }) {
               <li key={item.href}>
                 <a
                   href={item.href}
+                  onClick={(e) => handleSectionLinkClick(e, item.href)}
                   className={`relative rounded-lg px-3 py-2 text-sm font-medium transition-colors ${
                     isActive
                       ? 'text-[#E11D2E]'
@@ -140,10 +176,11 @@ export function Navbar({ isDark, toggleTheme }) {
       <AnimatePresence>
         {mobileOpen && (
           <motion.div
-            initial={{ opacity: 0, height: 0 }}
-            animate={{ opacity: 1, height: 'auto' }}
-            exit={{ opacity: 0, height: 0 }}
-            className="border-t border-slate-200 bg-white/95 px-4 pb-5 pt-3 backdrop-blur-lg dark:border-white/10 dark:bg-[#0B0F1A]/95 lg:hidden"
+            initial={{ opacity: 0, y: -8 }}
+            animate={{ opacity: 1, y: 0 }}
+            exit={{ opacity: 0, y: -8 }}
+            transition={{ duration: 0.14, ease: 'easeOut' }}
+            className="relative z-[60] max-h-[calc(100dvh-5rem)] overflow-y-auto border-t border-slate-200 bg-white/95 px-4 pb-5 pt-3 shadow-xl backdrop-blur-lg dark:border-white/10 dark:bg-[#0B0F1A]/95 lg:hidden"
           >
             <ul className="flex flex-col gap-1">
               {NAV_ITEMS.map((item) => {
@@ -152,8 +189,8 @@ export function Navbar({ isDark, toggleTheme }) {
                   <li key={item.href}>
                     <a
                       href={item.href}
-                      onClick={() => setMobileOpen(false)}
-                      className={`block rounded-lg px-3 py-2.5 text-sm font-semibold ${
+                      onClick={(e) => handleSectionLinkClick(e, item.href)}
+                      className={`block w-full rounded-lg px-3 py-2.5 text-left text-sm font-semibold ${
                         isActive
                           ? 'bg-[#E11D2E]/10 text-[#E11D2E]'
                           : 'text-slate-700 hover:bg-slate-100 dark:text-slate-200 dark:hover:bg-white/5'

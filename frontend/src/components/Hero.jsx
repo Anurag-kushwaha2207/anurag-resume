@@ -5,6 +5,7 @@ import { LINKS } from '../data/links';
 import { PROFILE } from '../data/resume';
 import { useReducedMotion } from '../hooks/useReducedMotion';
 import { getHeroVideoAsset } from '../utils/media';
+import { handleSectionLink } from '../utils/scroll';
 import { ActionLink } from './ActionLink';
 import { AnimatedGridBeams } from './AnimatedGridBeams';
 import { MagneticButton } from './MagneticButton';
@@ -99,6 +100,7 @@ export function Hero() {
             <MagneticButton>
               <a
                 href="#projects"
+                onClick={(e) => handleSectionLink(e, '#projects')}
                 className="inline-flex items-center gap-2.5 rounded-xl bg-[#E11D2E] px-6 py-3.5 text-sm font-semibold text-white shadow-red transition hover:bg-[#BE1222]"
               >
                 <span>View My Work</span>
@@ -109,6 +111,7 @@ export function Hero() {
             <MagneticButton>
               <a
                 href="#contact"
+                onClick={(e) => handleSectionLink(e, '#contact')}
                 className="inline-flex items-center gap-2 rounded-xl border-2 border-[#0B0F1A] bg-transparent px-6 py-3 text-sm font-semibold text-[#0B0F1A] transition hover:bg-[#0B0F1A] hover:text-white dark:border-white/40 dark:text-white dark:hover:border-white dark:hover:bg-white dark:hover:text-[#0B0F1A]"
               >
                 <span>Hire Me</span>
@@ -217,6 +220,7 @@ export function Hero() {
       <div className="relative z-20 mt-8 flex justify-center lg:absolute lg:bottom-6 lg:left-1/2 lg:mt-0 lg:-translate-x-1/2">
         <a
           href="#skills"
+          onClick={(e) => handleSectionLink(e, '#skills')}
           className="group flex flex-col items-center gap-1.5 text-xs font-semibold uppercase tracking-[0.2em] text-slate-500 transition hover:text-[#E11D2E] dark:text-slate-400"
         >
           <span>Scroll Down</span>

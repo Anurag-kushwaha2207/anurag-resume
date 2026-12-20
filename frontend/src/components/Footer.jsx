@@ -1,6 +1,7 @@
 import { Code2, Github, Linkedin, Mail } from 'lucide-react';
 import { LINKS } from '../data/links';
 import { PROFILE } from '../data/resume';
+import { handleSectionLink } from '../utils/scroll';
 import { ActionLink } from './ActionLink';
 import { InstagramIcon, ScholarIcon, WhatsAppIcon, XTwitterIcon, YouTubeIcon } from './SocialIcons';
 
@@ -53,6 +54,7 @@ export function Footer() {
               <li key={item.href}>
                 <a
                   href={item.href}
+                  onClick={(e) => handleSectionLink(e, item.href)}
                   className="text-slate-300 transition hover:text-[#E11D2E]"
                 >
                   {item.label}

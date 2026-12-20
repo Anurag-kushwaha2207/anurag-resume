@@ -2,6 +2,7 @@ import { motion } from 'framer-motion';
 import { ArrowRight, Github } from 'lucide-react';
 import { LINKS } from '../data/links';
 import { useReducedMotion } from '../hooks/useReducedMotion';
+import { handleSectionLink } from '../utils/scroll';
 import { ActionLink } from './ActionLink';
 import { AnimatedGridBeams } from './AnimatedGridBeams';
 import { MagneticButton } from './MagneticButton';
@@ -54,6 +55,7 @@ export function CtaBand() {
           <MagneticButton>
             <a
               href="#contact"
+              onClick={(e) => handleSectionLink(e, '#contact')}
               className="inline-flex items-center gap-2.5 rounded-xl bg-[#E11D2E] px-7 py-3.5 text-sm font-semibold text-white shadow-red transition hover:bg-[#BE1222]"
             >
               <span>Let&apos;s Talk</span>

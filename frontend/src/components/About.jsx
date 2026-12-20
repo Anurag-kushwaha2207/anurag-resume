@@ -2,6 +2,7 @@ import { motion } from 'framer-motion';
 import { ArrowRight, Globe2, MapPin, ShieldCheck } from 'lucide-react';
 import { PROFILE, STATS } from '../data/resume';
 import { useReducedMotion } from '../hooks/useReducedMotion';
+import { handleSectionLink } from '../utils/scroll';
 import { AnimatedGridBeams } from './AnimatedGridBeams';
 import { MagneticButton } from './MagneticButton';
 import { SmartImage } from './SmartImage';
@@ -111,6 +112,7 @@ export function About() {
             <MagneticButton>
               <a
                 href="#contact"
+                onClick={(e) => handleSectionLink(e, '#contact')}
                 className="inline-flex items-center gap-2.5 rounded-xl bg-[#E11D2E] px-6 py-3.5 text-sm font-semibold text-white shadow-red transition hover:bg-[#BE1222]"
               >
                 <span>Let&apos;s Work Together</span>
