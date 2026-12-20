@@ -49,7 +49,7 @@ export function About() {
                     2 Internships
                   </p>
                   <p className="text-xs font-medium text-slate-500 dark:text-slate-400">
-                    PSIT Startup &amp; OIB-SIP
+                    JAVICS &amp; OIB-SIP
                   </p>
                 </div>
               </div>

@@ -30,11 +30,11 @@ export const LINKS = {
       liveDemo: 'REPLACE_ME',
     },
     'visitor-pass-management': {
-      github: 'REPLACE_ME',
+      github: 'https://github.com/Anurag-kushwaha2207/Visitor_App',
       liveDemo: 'REPLACE_ME',
     },
     'federated-learning-dp-xai': {
-      github: 'REPLACE_ME',
+      github: 'https://github.com/Anurag-kushwaha2207/Explainable_Ai_With_Federeted_Learning-Diffrential_Privacy',
       liveDemo: 'https://kaggle.com/m/744851',
       kaggle: 'https://kaggle.com/m/744851',
     },

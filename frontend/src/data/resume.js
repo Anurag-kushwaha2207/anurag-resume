@@ -15,8 +15,8 @@ export const PROFILE = {
   aboutSummary:
     'Solid foundation in Data Structures, Algorithms, OOP and System Design. Hands-on with JavaScript, React, Node.js, MongoDB and Firebase, plus an IEEE research paper on differential privacy.',
   languagesSpoken: [
-    { language: 'English', proficiency: 'Professional' },
-    { language: 'Hindi', proficiency: 'Limited' },
+    { language: 'Hindi', proficiency: 'Professional' },
+    { language: 'English', proficiency: 'Limited' },
   ],
   internshipAvailability: 'Open to Summer 2027 Software Engineering Internship (Salesforce)',
 };

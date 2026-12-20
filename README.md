@@ -145,8 +145,8 @@ All external URLs are managed centrally in [`frontend/src/data/links.js`](fronte
 | **Email** | `anuragkushwaha2207@outlook.com` |
 | **WashWear (Live Demo)** | `https://laundryservices-b99f1.web.app` |
 | **MARGDARSHAK (GitHub)** | `https://github.com/Anurag-kushwaha2207/MARGDARSHAK` *(Next.js, TypeScript, Tailwind CSS, MapLibre GL JS, FastAPI, WebSockets, PostgreSQL/PostGIS, Redis, ST-DBSCAN, OSRM)* |
-| **Visitor Pass Management System (MERN)** | Ready for GitHub / Live Demo URLs in `links.js` |
-| **FL + Differential Privacy + XAI (Kaggle)** | `https://kaggle.com/m/744851` |
+| **Visitor Pass Management System (MERN)** | GitHub: `https://github.com/Anurag-kushwaha2207/Visitor_App` *(4-Role RBAC, Cryptographic QR, PDFKit, Docker)* |
+| **FL + Differential Privacy + XAI** | GitHub: `https://github.com/Anurag-kushwaha2207/Explainable_Ai_With_Federeted_Learning-Diffrential_Privacy` \| Kaggle: `https://kaggle.com/m/744851` |
 | **IEEE MPCON 2026 Publication** | `https://doi.org/10.1109/MPCON69668.2026.11508248` |
 | **IBM – Machine Learning with Python** | `https://coursera.org/verify/AJOHOAL3G9VP` |
 | **Google – AI Fundamentals** | `https://coursera.org/verify/CHN5SYRA25JM` |
@@ -159,7 +159,7 @@ All external URLs are managed centrally in [`frontend/src/data/links.js`](fronte
 | **HackShift (Cmd+Shift+Create 2026) – IIIT Delhi** | `/certificates/hackshift-iiit-delhi.pdf` |
 | **Zoho ManageEngine (GfG)** | `https://media.geeksforgeeks.org/courses/certificates/89c5a884e4e64487903150430b0dce83.pdf` *(with thumbnail)* |
 | **Prompt Engineering for Everyone (IBM / Cognitive Class)** | `https://courses.cognitiveclass.ai/certificates/0afeb72900194ef38f2153942bf28919` *(with thumbnail)* |
-| **Pending `"REPLACE_ME"` Slots** | `washwear.github`, `margdarshak.liveDemo`, `visitor-pass` links, `publications.wearableIot` |
+| **Pending `"REPLACE_ME"` Slots** | `washwear.github`, `margdarshak.liveDemo`, `visitor-pass-management.liveDemo`, `publications.wearableIot` |
 
 ---
 

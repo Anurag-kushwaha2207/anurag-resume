@@ -74,17 +74,17 @@ export const PROJECTS = [
     subtitle: 'MERN Stack Digital Gatekeeping & Pass Platform',
     category: 'MERN Stack',
     summary:
-      'Digitizes visitor check-in, host verification, pass issuance, and searchable audit logs—eliminating manual paper registers.',
+      'Role-based MERN system digitizing visitor pre-registration, host approval, JWT-signed QR passes, live camera scanning, and PDF badge downloads.',
     description:
-      'Replaces manual paper gate registers with a secure MERN workflow for campuses and organizations. Security teams log incoming visitors in seconds, generate verifiable digital visitor passes, capture check-in/check-out timestamps, and audit historical visits with clean role-based controls.',
-    techStack: ['MongoDB', 'Express.js', 'React', 'Node.js', 'Tailwind CSS', 'JWT'],
+      'Replaces manual paper gate registers with a secure, role-based MERN workflow across four portals (Super Admin, Security Officer, Host Employee, Visitor). Features cryptographic JWT-signed QR passes to prevent tampering, live browser QR scanning via html5-qrcode, automated PDF visitor badges via pdfkit, check-in/out audit timelines, and Docker Compose support.',
+    techStack: ['MongoDB', 'Express.js', 'React', 'Node.js', 'JWT', 'QR / PDFKit', 'Docker'],
     features: [
-      'Rapid digital visitor registration capturing purpose, host, and entry metadata',
-      'Instant digital pass generation and verification replacing physical registers',
-      'Active-on-premises status tracking with precise check-in and exit timestamps',
-      'Searchable historical logs and structured record-keeping for security teams',
+      '4-Role RBAC (Super Admin, Security Guard, Host Employee, Visitor) with JWT & bcryptjs',
+      'Tamper-proof cryptographic QR passes rendered with qrcode.react & scanned via html5-qrcode',
+      'Instant PDF visitor badge generation (pdfkit) and printable security check-in/out logs',
+      'Dynamic weekly traffic analytics charts and containerized Docker Compose deployment',
     ],
-    highlights: ['Paperless Gatekeeping', 'Instant Pass Issuance & Audit Trail'],
+    highlights: ['4-Role RBAC + Cryptographic QR', 'PDF Badge Engine & Docker'],
     imageKey: 'projects/visitor-pass.webp',
     imagePlaceholderPath: 'portfolio/images/projects/visitor-pass.webp',
     links: {
