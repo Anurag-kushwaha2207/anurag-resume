@@ -32,7 +32,7 @@ export function About() {
             <div className="animate-blob-morph relative h-full w-full overflow-hidden bg-white shadow-2xl dark:bg-[#13192B]">
               <SmartImage
                 imageKey="profile/about.jpg"
-                alt="Anurag Singh engineering workspace"
+                alt="Anurag Singh (Anurag Kushwaha) developer photo"
                 recommendedSize="800 × 960 px"
                 imgClassName="h-full w-full object-cover object-[42%_center]"
               />
