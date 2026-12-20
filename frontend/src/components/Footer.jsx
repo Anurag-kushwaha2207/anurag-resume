@@ -2,7 +2,7 @@ import { Code2, Github, Linkedin, Mail } from 'lucide-react';
 import { LINKS } from '../data/links';
 import { PROFILE } from '../data/resume';
 import { ActionLink } from './ActionLink';
-import { InstagramIcon, WhatsAppIcon, XTwitterIcon } from './SocialIcons';
+import { InstagramIcon, WhatsAppIcon, XTwitterIcon, YouTubeIcon } from './SocialIcons';
 
 const FOOTER_LINKS = [
   { label: 'Home', href: '#home' },
@@ -24,6 +24,7 @@ export function Footer() {
     { label: 'LeetCode', href: LINKS.social.leetcode, icon: Code2 },
     { label: 'Twitter (X)', href: LINKS.social.twitter, icon: XTwitterIcon },
     { label: 'Instagram', href: LINKS.social.instagram, icon: InstagramIcon },
+    { label: 'YouTube', href: LINKS.social.youtube, icon: YouTubeIcon },
     { label: 'WhatsApp', href: LINKS.social.whatsapp, icon: WhatsAppIcon },
     { label: 'Email', href: LINKS.social.email, icon: Mail },
   ];

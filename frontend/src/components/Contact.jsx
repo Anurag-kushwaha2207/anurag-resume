@@ -8,7 +8,7 @@ import { trackEvent } from '../utils/analytics';
 import { submitContactMessage } from '../utils/contact';
 import { ActionLink } from './ActionLink';
 import { MagneticButton } from './MagneticButton';
-import { InstagramIcon, WhatsAppIcon, XTwitterIcon } from './SocialIcons';
+import { InstagramIcon, WhatsAppIcon, XTwitterIcon, YouTubeIcon } from './SocialIcons';
 
 const INITIAL_FORM = {
   name: '',
@@ -66,6 +66,7 @@ export function Contact() {
     { label: 'LeetCode', href: LINKS.social.leetcode, icon: Code2 },
     { label: 'Twitter (X)', href: LINKS.social.twitter, icon: XTwitterIcon },
     { label: 'Instagram', href: LINKS.social.instagram, icon: InstagramIcon },
+    { label: 'YouTube', href: LINKS.social.youtube, icon: YouTubeIcon },
     { label: 'WhatsApp', href: LINKS.social.whatsapp, icon: WhatsAppIcon },
     { label: 'Email', href: LINKS.social.email, icon: Mail },
   ];

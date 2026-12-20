@@ -134,16 +134,14 @@ export const PUBLICATIONS = [
 
 export const ACHIEVEMENTS = [
   {
-    id: 'dsa-streak',
-    title: 'LeetCode 650+ & GeeksforGeeks 100+',
+    id: 'leetcode-streak',
+    title: 'LeetCode 650+ Problems',
     metric: '300+ Day Streak • 12 Badges',
     description:
-      'Solved 650+ algorithmic problems on LeetCode maintaining a 300+ day streak with 12 badges, alongside 100+ DSA problems on GeeksforGeeks.',
+      'Solved 650+ algorithmic problems on LeetCode while maintaining a 300+ day coding streak and earning 12 achievement badges.',
     iconName: 'Trophy',
     url: LINKS.social.leetcode,
     ctaLabel: 'View LeetCode Profile',
-    secondaryUrl: LINKS.certifications.gfg160Days,
-    secondaryLabel: 'GfG 160-Day Cert',
   },
   {
     id: 'tudedude',
@@ -164,6 +162,16 @@ export const ACHIEVEMENTS = [
     iconName: 'Zap',
     url: LINKS.achievements.hackshift,
     ctaLabel: 'View Certificate',
+  },
+  {
+    id: 'gfg-dsa',
+    title: 'GeeksforGeeks 100+ DSA & 160-Day Track',
+    metric: '160 Days Problem Solving',
+    description:
+      'Solved 100+ DSA problems on GeeksforGeeks and completed the 160 Days of Problem Solving coding challenge.',
+    iconName: 'Code2',
+    url: LINKS.certifications.gfg160Days,
+    ctaLabel: 'View GfG Certificate',
   },
 ];
 

@@ -1,5 +1,5 @@
 import { motion } from 'framer-motion';
-import { Award, BadgeCheck, ExternalLink, Trophy, Zap } from 'lucide-react';
+import { Award, BadgeCheck, Code2, ExternalLink, Trophy, Zap } from 'lucide-react';
 import { ACHIEVEMENTS, CERTIFICATIONS } from '../data/resume';
 import { useReducedMotion } from '../hooks/useReducedMotion';
 import { getImageAsset } from '../utils/media';
@@ -9,6 +9,7 @@ const ICON_MAP = {
   Trophy,
   Award,
   Zap,
+  Code2,
 };
 
 export function Achievements() {
@@ -32,8 +33,8 @@ export function Achievements() {
           </p>
         </div>
 
-        {/* Achievements Cards */}
-        <div className="mt-12 grid grid-cols-1 gap-6 md:grid-cols-3">
+        {/* 4 Achievements Cards in 1 Row */}
+        <div className="mt-12 grid grid-cols-1 gap-5 sm:grid-cols-2 lg:grid-cols-4">
           {ACHIEVEMENTS.map((item, idx) => {
             const Icon = ICON_MAP[item.iconName] || Trophy;
             return (
@@ -42,28 +43,28 @@ export function Achievements() {
                 initial={reducedMotion ? false : { opacity: 0, y: 24 }}
                 whileInView={{ opacity: 1, y: 0 }}
                 viewport={{ once: true, amount: 0.05 }}
-                transition={{ duration: 0.5, delay: idx * 0.1 }}
-                className="flex flex-col justify-between rounded-3xl border border-slate-200 bg-[#FAFAFA] p-6 shadow-card transition hover:-translate-y-1 hover:border-[#E11D2E]/40 dark:border-white/10 dark:bg-[#13192B] dark:shadow-card-dark"
+                transition={{ duration: 0.5, delay: idx * 0.08 }}
+                className="flex flex-col justify-between rounded-3xl border border-slate-200 bg-[#FAFAFA] p-5 shadow-card transition hover:-translate-y-1 hover:border-[#E11D2E]/40 dark:border-white/10 dark:bg-[#13192B] dark:shadow-card-dark"
               >
                 <div>
-                  <div className="flex items-center justify-between">
-                    <div className="flex h-12 w-12 items-center justify-center rounded-2xl bg-[#E11D2E] text-white shadow-red">
-                      <Icon className="h-6 w-6" aria-hidden="true" />
+                  <div className="flex flex-wrap items-center justify-between gap-2">
+                    <div className="flex h-11 w-11 shrink-0 items-center justify-center rounded-2xl bg-[#E11D2E] text-white shadow-red">
+                      <Icon className="h-5 w-5" aria-hidden="true" />
                     </div>
-                    <span className="rounded-full bg-[#E11D2E]/10 px-3 py-1 text-xs font-bold text-[#E11D2E]">
+                    <span className="rounded-full bg-[#E11D2E]/10 px-2.5 py-1 text-xs font-bold text-[#E11D2E]">
                       {item.metric}
                     </span>
                   </div>
 
-                  <h3 className="mt-5 font-display text-lg font-bold text-[#0B0F1A] dark:text-white">
+                  <h3 className="mt-4 font-display text-base font-bold leading-snug text-[#0B0F1A] dark:text-white">
                     {item.title}
                   </h3>
-                  <p className="mt-2 text-sm leading-relaxed text-slate-600 dark:text-slate-300">
+                  <p className="mt-2 text-xs leading-relaxed text-slate-600 dark:text-slate-300 sm:text-sm">
                     {item.description}
                   </p>
                 </div>
 
-                <div className="mt-5 flex flex-wrap items-center gap-4 pt-3">
+                <div className="mt-5 pt-2">
                   <ActionLink
                     href={item.url}
                     ariaLabel={item.title}
@@ -72,31 +73,18 @@ export function Achievements() {
                     <span>{item.ctaLabel}</span>
                     <ExternalLink className="h-3.5 w-3.5" aria-hidden="true" />
                   </ActionLink>
-                  {item.secondaryUrl && (
-                    <ActionLink
-                      href={item.secondaryUrl}
-                      ariaLabel={`${item.title} — ${item.secondaryLabel}`}
-                      className="inline-flex items-center gap-1.5 text-xs font-bold uppercase tracking-wider text-slate-700 transition hover:text-[#E11D2E] hover:underline dark:text-slate-200"
-                    >
-                      <span>{item.secondaryLabel}</span>
-                      <ExternalLink className="h-3.5 w-3.5" aria-hidden="true" />
-                    </ActionLink>
-                  )}
                 </div>
               </motion.div>
             );
           })}
         </div>
 
-        {/* 6 Certifications Grid */}
+        {/* Certifications Grid */}
         <div className="mt-16">
           <div className="mb-6 flex items-center justify-between">
             <h3 className="font-display text-xl font-bold text-[#0B0F1A] dark:text-white sm:text-2xl">
               Verified Certifications <span className="text-[#E11D2E]">({CERTIFICATIONS.length})</span>
             </h3>
-            <span className="hidden text-xs font-mono text-slate-400 sm:inline">
-              Add certificate images in portfolio/images/certificates/
-            </span>
           </div>
 
           <div className="grid grid-cols-1 gap-4 sm:grid-cols-2 lg:grid-cols-3">

@@ -140,6 +140,7 @@ All external URLs are managed centrally in [`frontend/src/data/links.js`](fronte
 | **LeetCode** | `https://leetcode.com/u/AnuragKushwaha2207` |
 | **X (Twitter)** | `https://x.com/anuragkush2207` |
 | **Instagram** | `https://www.instagram.com/Anuragkushwaha2207` |
+| **YouTube** | `https://www.youtube.com/@AnuragTalkies` |
 | **WhatsApp** | `+91 9837101838` (`https://wa.me/919837101838`) |
 | **Email** | `anuragkushwaha2207@outlook.com` |
 | **WashWear (Live Demo)** | `https://laundryservices-b99f1.web.app` |
