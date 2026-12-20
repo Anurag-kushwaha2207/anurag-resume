@@ -64,6 +64,7 @@ anurag-resume/
 │       │   ├── useTheme.js
 │       │   └── useTilt.js     # Vanilla-tilt 3D perspective & glare calculations
 │       ├── utils/
+│       │   ├── analytics.js   # Google Analytics 4 (GA4) loader + custom event tracker
 │       │   ├── contact.js     # Formspree / Web3Forms / pre-filled mailto: handler
 │       │   └── media.js       # Vite @images import.meta.glob resolver with extension fallback
 │       └── components/
@@ -169,13 +170,19 @@ Heavy project screenshots (~`20.2 MB` combined as raw PNGs) were resized and com
 
 ---
 
-## Zero-Backend Contact Form
+## Zero-Backend Contact Form & Google Analytics (GA4)
 
+### Contact Form
 `frontend/src/utils/contact.js` handles inquiries cleanly without any backend server:
 - **Default:** Validates inputs and opens a pre-filled `mailto:anuragkushwaha2207@outlook.com` compose draft.
 - **Optional Silent Delivery:** Copy `frontend/.env.example` to `frontend/.env` and set either:
   - `VITE_FORMSPREE_ENDPOINT=https://formspree.io/f/your_form_id`
   - `VITE_WEB3FORMS_KEY=your_web3forms_access_key`
+
+### Google Analytics 4 (`analytics.js`)
+`frontend/src/utils/analytics.js` initializes GA4 (`gtag.js`) with anonymized IP and tracks `project_open`, `outbound_click`, `contact_submit`, and `theme_toggle` events once activated:
+1. Enable **Google Analytics** in [Firebase Console → Project Settings → Integrations](https://console.firebase.google.com/project/anuragkushwaha-2207/settings/integrations) (or create a Web Stream at [analytics.google.com](https://analytics.google.com/)) to get your `G-XXXXXXXXXX` Measurement ID.
+2. Paste it into `LINKS.analytics.gaMeasurementId` inside `frontend/src/data/links.js` (or `VITE_GA_MEASUREMENT_ID` in `frontend/.env`), then rebuild & redeploy.
 
 ---
 

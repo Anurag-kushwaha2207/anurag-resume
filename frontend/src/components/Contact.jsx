@@ -4,6 +4,7 @@ import { useState } from 'react';
 import { LINKS } from '../data/links';
 import { PROFILE } from '../data/resume';
 import { useReducedMotion } from '../hooks/useReducedMotion';
+import { trackEvent } from '../utils/analytics';
 import { submitContactMessage } from '../utils/contact';
 import { ActionLink } from './ActionLink';
 import { MagneticButton } from './MagneticButton';
@@ -42,6 +43,7 @@ export function Contact() {
 
     try {
       const response = await submitContactMessage(form);
+      trackEvent('contact_submit', { mode: response.mode });
       setStatus({
         type: 'success',
         message: response.message,

@@ -52,6 +52,10 @@ export const LINKS = {
     zohoGfg: 'REPLACE_ME',
     gfg160Days: 'https://geeksforgeeks.org/certificate/89c5a884e4e64487903150430b0dce83',
   },
+  analytics: {
+    // Paste your Google Analytics 4 Measurement ID (e.g. G-XXXXXXXXXX) here
+    gaMeasurementId: 'REPLACE_ME',
+  },
 };
 
 export function isLinkAvailable(url) {

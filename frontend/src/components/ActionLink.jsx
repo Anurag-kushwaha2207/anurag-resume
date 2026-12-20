@@ -1,4 +1,5 @@
 import { isLinkAvailable } from '../data/links';
+import { trackEvent } from '../utils/analytics';
 
 /**
  * Renders an external/internal link when available, or a disabled button with
@@ -18,6 +19,13 @@ export function ActionLink({
 
   if (available) {
     const isExternal = href.startsWith('http://') || href.startsWith('https://');
+    const handleClick = (e) => {
+      trackEvent('outbound_click', {
+        label: ariaLabel || href,
+        url: href,
+      });
+      if (onClick) onClick(e);
+    };
     return (
       <a
         href={href}
@@ -25,7 +33,7 @@ export function ActionLink({
         rel={isExternal ? 'noopener noreferrer' : undefined}
         aria-label={ariaLabel}
         title={title}
-        onClick={onClick}
+        onClick={handleClick}
         className={className}
         {...rest}
       >

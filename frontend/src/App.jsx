@@ -1,4 +1,5 @@
 import { MotionConfig } from 'framer-motion';
+import { useEffect } from 'react';
 import { About } from './components/About';
 import { Achievements } from './components/Achievements';
 import { Contact } from './components/Contact';
@@ -12,9 +13,14 @@ import { Projects } from './components/Projects';
 import { Publications } from './components/Publications';
 import { Skills } from './components/Skills';
 import { useTheme } from './hooks/useTheme';
+import { initAnalytics } from './utils/analytics';
 
 export default function App() {
   const { isDark, toggleTheme } = useTheme();
+
+  useEffect(() => {
+    initAnalytics();
+  }, []);
 
   return (
     <MotionConfig reducedMotion="user">

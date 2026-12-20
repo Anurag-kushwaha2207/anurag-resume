@@ -1,6 +1,7 @@
 import { motion, useMotionValue, useSpring, useTransform } from 'framer-motion';
 import { useEffect, useId, useRef, useState } from 'react';
 import { useReducedMotion } from '../hooks/useReducedMotion';
+import { trackEvent } from '../utils/analytics';
 
 const BASE_ROPE_HEIGHT = 64;
 const SNAP_THRESHOLD = 20;
@@ -42,6 +43,8 @@ export function ThemePullRope({ isDark, toggleTheme }) {
     maxDeltaY: 0,
     toggledDuringDrag: false,
   });
+  const isDarkRef = useRef(isDark);
+  isDarkRef.current = isDark;
 
   useEffect(() => {
     const handlePointerMove = (e) => {
@@ -60,6 +63,10 @@ export function ThemePullRope({ isDark, toggleTheme }) {
       if (dampedY >= SNAP_THRESHOLD && !dragStateRef.current.toggledDuringDrag) {
         dragStateRef.current.toggledDuringDrag = true;
         setSnapFlash(true);
+        trackEvent('theme_toggle', {
+          method: 'rope_drag',
+          next_theme: isDarkRef.current ? 'light' : 'dark',
+        });
         toggleTheme();
         window.setTimeout(() => setSnapFlash(false), 320);
       }
@@ -77,6 +84,10 @@ export function ThemePullRope({ isDark, toggleTheme }) {
         // Animate a tactile pull-and-bounce on click/tap
         pullY.set(28);
         setSnapFlash(true);
+        trackEvent('theme_toggle', {
+          method: 'rope_tap',
+          next_theme: isDarkRef.current ? 'light' : 'dark',
+        });
         toggleTheme();
         window.setTimeout(() => {
           pullY.set(0);
@@ -118,6 +129,10 @@ export function ThemePullRope({ isDark, toggleTheme }) {
       e.preventDefault();
       pullY.set(28);
       setSnapFlash(true);
+      trackEvent('theme_toggle', {
+        method: 'keyboard',
+        next_theme: isDarkRef.current ? 'light' : 'dark',
+      });
       toggleTheme();
       window.setTimeout(() => {
         pullY.set(0);

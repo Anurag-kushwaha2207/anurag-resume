@@ -4,6 +4,7 @@ import { useMemo, useState } from 'react';
 import { PROJECTS, hydrateProjectsWithLinks } from '../data/projects';
 import { useReducedMotion } from '../hooks/useReducedMotion';
 import { useTilt } from '../hooks/useTilt';
+import { trackEvent } from '../utils/analytics';
 import { ActionLink } from './ActionLink';
 import { ProjectModal } from './ProjectModal';
 import { SmartImage } from './SmartImage';
@@ -166,6 +167,14 @@ export function Projects() {
   const projects = useMemo(() => hydrateProjectsWithLinks(PROJECTS), []);
   const [selectedProject, setSelectedProject] = useState(null);
 
+  const handleSelectProject = (project) => {
+    trackEvent('project_open', {
+      project_slug: project.slug,
+      project_title: project.title,
+    });
+    setSelectedProject(project);
+  };
+
   return (
     <section id="projects" className="bg-white py-20 dark:bg-[#0E1320] sm:py-24">
       <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
@@ -194,7 +203,7 @@ export function Projects() {
               key={project.slug || project.title}
               project={project}
               index={index}
-              onSelect={setSelectedProject}
+              onSelect={handleSelectProject}
               reducedMotion={reducedMotion}
             />
           ))}
