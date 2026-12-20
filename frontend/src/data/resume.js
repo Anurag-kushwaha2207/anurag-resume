@@ -96,7 +96,7 @@ export const EDUCATION = [
   {
     id: 'psit',
     degree: 'B.Tech Computer Science',
-    institution: 'Pranveer Singh Institute of Technology, Kanpur',
+    institution: 'Pranveer Singh Institute of Technology (PSIT), Kanpur',
     period: 'Sep 2024 – Jun 2028 (Expected)',
     detail: 'Class of 2028 • Focus on Algorithms, Full Stack Engineering & Privacy-Preserving AI',
   },
