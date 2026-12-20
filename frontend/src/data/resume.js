@@ -27,7 +27,7 @@ export const STATS = [
   { value: '3+', label: 'Major Projects' },
   { value: '2', label: 'Research Publications' },
   { value: '2', label: 'Internships' },
-  { value: '6', label: 'Certifications' },
+  { value: '7', label: 'Certifications' },
 ];
 
 export const SKILL_GROUPS = [
@@ -209,5 +209,12 @@ export const CERTIFICATIONS = [
     issuer: 'GeeksforGeeks (GfG)',
     imageKey: 'certificates/zoho-gfg.png',
     url: LINKS.certifications.zohoGfg,
+  },
+  {
+    id: 'ibm-prompt-eng',
+    title: 'Prompt Engineering for Everyone',
+    issuer: 'Cognitive Class (IBM Skills Network)',
+    imageKey: 'certificates/ibm-prompt-engineering.jpg',
+    url: LINKS.certifications.ibmPromptEngineering,
   },
 ];

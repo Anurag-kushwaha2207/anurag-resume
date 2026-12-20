@@ -92,7 +92,7 @@ export function Achievements() {
         <div className="mt-16">
           <div className="mb-6 flex items-center justify-between">
             <h3 className="font-display text-xl font-bold text-[#0B0F1A] dark:text-white sm:text-2xl">
-              Verified Certifications <span className="text-[#E11D2E]">(6)</span>
+              Verified Certifications <span className="text-[#E11D2E]">({CERTIFICATIONS.length})</span>
             </h3>
             <span className="hidden text-xs font-mono text-slate-400 sm:inline">
               Add certificate images in portfolio/images/certificates/

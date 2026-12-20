@@ -138,6 +138,9 @@ All external URLs are managed centrally in [`frontend/src/data/links.js`](fronte
 | **GitHub** | `https://github.com/Anurag-kushwaha2207` |
 | **LinkedIn** | `https://linkedin.com/in/anurag-singh-393521245` |
 | **LeetCode** | `https://leetcode.com/u/AnuragKushwaha2207` |
+| **X (Twitter)** | `https://x.com/anuragkush2207` |
+| **Instagram** | `https://www.instagram.com/Anuragkushwaha2207` |
+| **WhatsApp** | `+91 9837101838` (`https://wa.me/919837101838`) |
 | **Email** | `anuragkushwaha2207@outlook.com` |
 | **WashWear (Live Demo)** | `https://laundryservices-b99f1.web.app` |
 | **MARGDARSHAK (GitHub)** | `https://github.com/Anurag-kushwaha2207/MARGDARSHAK` *(Next.js, TypeScript, Tailwind CSS, MapLibre GL JS, FastAPI, WebSockets, PostgreSQL/PostGIS, Redis, ST-DBSCAN, OSRM)* |
@@ -153,7 +156,9 @@ All external URLs are managed centrally in [`frontend/src/data/links.js`](fronte
 | **Oracle Cloud Infrastructure 2025** | `/certificates/oci-2025.jpg` *(hosted in `public/certificates/`)* |
 | **Tudedude Buildathon (Top 10 Finalist)** | `/certificates/tudedude-buildathon.jpg` |
 | **HackShift (Cmd+Shift+Create 2026) – IIIT Delhi** | `/certificates/hackshift-iiit-delhi.pdf` |
-| **Pending `"REPLACE_ME"` Slots** | `certifications.zohoGfg`, `washwear.github`, `margdarshak.liveDemo`, `visitor-pass` links, `publications.wearableIot` |
+| **Zoho ManageEngine (GfG)** | `https://media.geeksforgeeks.org/courses/certificates/89c5a884e4e64487903150430b0dce83.pdf` *(with thumbnail)* |
+| **Prompt Engineering for Everyone (IBM / Cognitive Class)** | `https://courses.cognitiveclass.ai/certificates/0afeb72900194ef38f2153942bf28919` *(with thumbnail)* |
+| **Pending `"REPLACE_ME"` Slots** | `washwear.github`, `margdarshak.liveDemo`, `visitor-pass` links, `publications.wearableIot` |
 
 ---
 

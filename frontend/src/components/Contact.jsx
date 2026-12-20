@@ -8,6 +8,7 @@ import { trackEvent } from '../utils/analytics';
 import { submitContactMessage } from '../utils/contact';
 import { ActionLink } from './ActionLink';
 import { MagneticButton } from './MagneticButton';
+import { InstagramIcon, WhatsAppIcon, XTwitterIcon } from './SocialIcons';
 
 const INITIAL_FORM = {
   name: '',
@@ -63,6 +64,9 @@ export function Contact() {
     { label: 'GitHub', href: LINKS.social.github, icon: Github },
     { label: 'LinkedIn', href: LINKS.social.linkedin, icon: Linkedin },
     { label: 'LeetCode', href: LINKS.social.leetcode, icon: Code2 },
+    { label: 'Twitter (X)', href: LINKS.social.twitter, icon: XTwitterIcon },
+    { label: 'Instagram', href: LINKS.social.instagram, icon: InstagramIcon },
+    { label: 'WhatsApp', href: LINKS.social.whatsapp, icon: WhatsAppIcon },
     { label: 'Email', href: LINKS.social.email, icon: Mail },
   ];
 
@@ -152,6 +156,33 @@ export function Contact() {
                     className="flex h-8 w-8 shrink-0 items-center justify-center rounded-lg bg-white/10 text-slate-200 transition hover:bg-[#E11D2E]"
                   >
                     {copiedField === 'phone' ? <Check className="h-4 w-4" /> : <Copy className="h-4 w-4" />}
+                  </button>
+                </div>
+
+                {/* WhatsApp */}
+                <div className="flex items-center justify-between gap-3 rounded-2xl border border-white/10 bg-white/5 p-4">
+                  <div className="flex items-center gap-3">
+                    <div className="flex h-10 w-10 shrink-0 items-center justify-center rounded-xl bg-emerald-600 text-white">
+                      <WhatsAppIcon className="h-4 w-4" />
+                    </div>
+                    <div>
+                      <p className="text-xs text-slate-400">WhatsApp</p>
+                      <ActionLink
+                        href={LINKS.social.whatsapp}
+                        ariaLabel="Chat on WhatsApp"
+                        className="text-sm font-semibold text-white hover:text-emerald-400"
+                      >
+                        +91 {PROFILE.phone} (Chat Now)
+                      </ActionLink>
+                    </div>
+                  </div>
+                  <button
+                    type="button"
+                    onClick={() => handleCopy('whatsapp', PROFILE.phone)}
+                    aria-label="Copy WhatsApp number"
+                    className="flex h-8 w-8 shrink-0 items-center justify-center rounded-lg bg-white/10 text-slate-200 transition hover:bg-emerald-600"
+                  >
+                    {copiedField === 'whatsapp' ? <Check className="h-4 w-4" /> : <Copy className="h-4 w-4" />}
                   </button>
                 </div>
 
