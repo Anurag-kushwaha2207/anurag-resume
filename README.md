@@ -1,7 +1,7 @@
 # Anurag Singh — 3D Full-Stack Developer Portfolio
 
-> **Live Deployment:** [https://anuragkushwaha-2207.web.app](https://anuragkushwaha-2207.web.app)  
-> **Custom Domain Setup:** `anuragkushwaha.me` (via GitHub Student Developer Pack / Namecheap + Firebase Hosting)
+> **Live Deployment:** [https://anuragkushwaha.site](https://anuragkushwaha.site) *(Firebase backup: [https://anuragkushwaha-2207.web.app](https://anuragkushwaha-2207.web.app))*  
+> **Custom Domain Setup:** `anuragkushwaha.site` (via GoDaddy + Firebase Hosting with free SSL)
 
 A production-ready, cinematic 3D personal portfolio for **Anurag Singh** (`Software Engineer | Full Stack Developer`), built with **React 18**, **Vite**, **Tailwind CSS**, **Framer Motion**, and **React Three Fiber (Three.js)**—engineered as a fast, zero-backend static web application.
 
@@ -16,7 +16,7 @@ A production-ready, cinematic 3D personal portfolio for **Anurag Singh** (`Softw
 - [Image Assets & Optimization (`98%` Size Reduction)](#image-assets--optimization-98-size-reduction)
 - [Zero-Backend Contact Form](#zero-backend-contact-form)
 - [Local Development & Build](#local-development--build)
-- [Firebase Hosting & Custom Domain (`anuragkushwaha.me`)](#firebase-hosting--custom-domain-anuragkushwahame)
+- [Firebase Hosting & Custom Domain (`anuragkushwaha.site`)](#firebase-hosting--custom-domain-anuragkushwahasite)
 
 ---
 
@@ -211,7 +211,7 @@ Open `http://localhost:5173` (or run `npm run build && npm run preview` to test 
 
 ---
 
-## Firebase Hosting & Custom Domain (`anuragkushwaha.me`)
+## Firebase Hosting & Custom Domain (`anuragkushwaha.site`)
 
 ### Deploy Updates to Firebase
 ```bash
@@ -220,8 +220,9 @@ npm run build
 firebase deploy --only hosting
 ```
 
-### Connect `anuragkushwaha.me` (Namecheap Student Pack)
-1. Complete the free `.me` domain checkout on Namecheap (`https://nc.me/`).
-2. Open [Firebase Hosting Console](https://console.firebase.google.com/project/anuragkushwaha-2207/hosting/sites) → **Add custom domain** → enter `anuragkushwaha.me`.
-3. Add the Firebase verification `TXT` record and `A` / `CNAME` records inside **Namecheap → Domain List → Manage → Advanced DNS**.
-4. Firebase automatically provisions free SSL once DNS propagates.
+### Connect `anuragkushwaha.site` (GoDaddy)
+1. Open [Firebase Hosting Console](https://console.firebase.google.com/project/anuragkushwaha-2207/hosting/sites) → **Add custom domain** → enter `anuragkushwaha.site`.
+2. In **GoDaddy → My Domains → `anuragkushwaha.site` → DNS**:
+   - Remove any default **Forwarding** or **Parked** `A` records.
+   - Add the Firebase `A` record (`@` → `199.36.158.100`) and verification `TXT` record (`@` → `hosting-site=anuragkushwaha-2207`).
+3. Firebase automatically verifies DNS and provisions free SSL (HTTPS).
