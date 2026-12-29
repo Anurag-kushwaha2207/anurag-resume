@@ -8,7 +8,7 @@ export const PROFILE = {
   title: 'Software Engineer | Full Stack Developer',
   location: 'Lakhna, Etawah, Uttar Pradesh, India',
   phone: '9837101838',
-  email: 'anuragkushwaha2207@outlook.com',
+  email: 'contact@anuragkushwaha.site',
   tagline: 'Building Smart, Secure Software',
   heroIntro:
     'B.Tech CSE undergraduate (Class of 2028) focused on building scalable full-stack web applications, interactive 3D websites, and privacy-preserving AI systems. I combine clean UI/UX design in Figma with modern web engineering to turn ideas into smooth, user-centric products. IEEE-published researcher passionate about AI, IoT, and creative web experiences.',

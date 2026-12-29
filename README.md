@@ -185,7 +185,7 @@ Heavy project screenshots (~`20.2 MB` combined as raw PNGs) were resized and com
 
 ### Contact Form
 `frontend/src/utils/contact.js` handles inquiries cleanly without any backend server:
-- **Default:** Validates inputs and opens a pre-filled `mailto:anuragkushwaha2207@outlook.com` compose draft.
+- **Default:** Validates inputs and opens a pre-filled `mailto:contact@anuragkushwaha.site` compose draft.
 - **Optional Silent Delivery:** Copy `frontend/.env.example` to `frontend/.env` and set either:
   - `VITE_FORMSPREE_ENDPOINT=https://formspree.io/f/your_form_id`
   - `VITE_WEB3FORMS_KEY=your_web3forms_access_key`
