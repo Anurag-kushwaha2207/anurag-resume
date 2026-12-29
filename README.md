@@ -143,7 +143,7 @@ All external URLs are managed centrally in [`frontend/src/data/links.js`](fronte
 | **YouTube** | `https://www.youtube.com/@AnuragTalkies` |
 | **Google Scholar** | `https://scholar.google.com/citations?hl=en&user=-fbByAcAAAAJ` |
 | **WhatsApp** | `+91 9837101838` (`https://wa.me/919837101838`) |
-| **Email** | `anuragkushwaha2207@outlook.com` |
+| **Email** | `contact@anuragkushwaha.site` |
 | **WashWear (Live Demo)** | `https://laundryservices-b99f1.web.app` |
 | **MARGDARSHAK (GitHub)** | `https://github.com/Anurag-kushwaha2207/MARGDARSHAK` *(Next.js, TypeScript, Tailwind CSS, MapLibre GL JS, FastAPI, WebSockets, PostgreSQL/PostGIS, Redis, ST-DBSCAN, OSRM)* |
 | **Visitor Pass Management System (MERN)** | GitHub: `https://github.com/Anurag-kushwaha2207/Visitor_App` \| Live: `https://visitor-app-2207.web.app` *(4-Role RBAC, Cryptographic QR, PDFKit, Docker)* |

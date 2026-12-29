@@ -15,7 +15,7 @@ export const LINKS = {
     scholar: 'https://scholar.google.com/citations?hl=en&user=-fbByAcAAAAJ',
     whatsapp: 'https://wa.me/919837101838',
     geeksforgeeks: 'REPLACE_ME',
-    email: 'mailto:anuragkushwaha2207@outlook.com',
+    email: 'mailto:contact@anuragkushwaha.site',
     phone: 'tel:+919837101838',
   },
   resume: {
